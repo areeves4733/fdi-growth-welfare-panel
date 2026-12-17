@@ -1,0 +1,21 @@
+country_code,country_name,all_welfare_spells,nonoverlap_spells,annual_median_growth,annual_bottom40_growth,annual_manufacturing_va_growth,annual_services_va_growth,annual_bottom40_minus_median,production_measure
+ABW,Aruba,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+BHS,"Bahamas, The",0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+BRB,Barbados,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+CPV,Cabo Verde,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+COG,"Congo, Republic of",1,1,5.337137912382008,3.659093405316311,6.220984655047925,5.416588816942897,-1.6780445070656973,WDI real sectoral value added; NOT domestic-owned value added
+CYP,Cyprus,16,4,1.3686687556988297,1.6524537149905818,0.6654213094379712,3.8688287931151883,0.28378495929175207,WDI real sectoral value added; NOT domestic-owned value added
+GRD,Grenada,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+GUY,Guyana,1,1,10.199093340268382,9.692679407806873,2.9373751430741755,5.307562186357742,-0.5064139324615091,WDI real sectoral value added; NOT domestic-owned value added
+HKG,"Hong Kong SAR, China",0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+IRL,Ireland,14,5,2.8843356651015357,3.433254597040464,8.91193895388447,5.250098868687343,0.5489189319389283,WDI real sectoral value added; NOT domestic-owned value added
+LBN,Lebanon,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+LBR,Liberia,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+MLT,Malta,14,3,2.874513951113094,2.87825365446068,1.685503468053725,6.430579493502339,0.0037397033475858876,WDI real sectoral value added; NOT domestic-owned value added
+MNG,Mongolia,3,1,7.272052379885277,7.851160148404548,7.451190073660671,10.296581570824372,0.5791077685192709,WDI real sectoral value added; NOT domestic-owned value added
+MOZ,Mozambique,5,2,3.0268578979251965,3.5759366000386117,9.742892523562773,7.866393111309459,0.5490787021134151,WDI real sectoral value added; NOT domestic-owned value added
+NLD,Netherlands,13,5,1.7823001516607135,2.21176210598623,3.2693355578264187,2.700897573093084,0.42946195432551626,WDI real sectoral value added; NOT domestic-owned value added
+NCL,New Caledonia,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+PLW,Palau,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added
+SYC,Seychelles,1,1,4.034282315819029,3.550306876120112,3.568001519083775,8.044546581500665,-0.4839754396989169,WDI real sectoral value added; NOT domestic-owned value added
+SGP,Singapore,0,0,,,,,,WDI real sectoral value added; NOT domestic-owned value added

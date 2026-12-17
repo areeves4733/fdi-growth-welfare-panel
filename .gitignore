@@ -1,0 +1,22 @@
+﻿# Local datasets and intermediate files
+/data/
+**/raw/
+**/restricted/
+**/microdata/
+**/intermediate/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local development files
+.vscode/
+.env
+.ipynb_checkpoints/
+
+# Cleanup records and backups
+_cleanup_audit/
+_cleanup_review/
+*.bak

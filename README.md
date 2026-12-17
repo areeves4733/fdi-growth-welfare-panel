@@ -1,37 +1,79 @@
-# Foreign Direct Investment and Domestic Economic Linkages in Ireland
+﻿# FDI, Growth, and Welfare
 
-### Overview
+Research repository for a Columbia University Political Science
+Honors thesis examining the relationship between foreign direct
+investment (FDI), domestic productive development, and household
+economic welfare.
 
-This repository contains Python code developed for an independent undergraduate research project examining the relationship between multinational activity, domestic economic linkages, and indigenous enterprise development in Ireland.
+## Research question
 
-Using data from the Annual Business Survey of Economic Impact (ABSEI), covering 2000–2024, the project investigates whether the expansion of foreign-owned enterprises has been accompanied by stronger domestic sourcing relationships and improvements in indigenous productive capabilities.
+Under what conditions, and over what time horizons, is FDI-led
+development associated with sustained domestic productive development
+and broadly shared household prosperity?
 
-### Research Questions
+Ireland serves as the principal historical and institutional case
+within a broader comparative research design.
 
-1. To what extent has the expansion of multinational activity in Ireland been accompanied by stronger domestic economic linkages and indigenous enterprise development?
-2. How might government institutions and industrial policies facilitate the development of domestic productive capabilities?
+## Research design
 
-### Data
+### 1. International welfare analysis
 
-The analysis draws on ABSEI data, including:
+Examines the relationship between preceding sectoral FDI flows and
+subsequent household welfare growth across the income and consumption
+distribution.
 
-- Employment, sales, exports, and value added
-- Irish-sourced materials and services
-- Enterprise ownership and sector classifications
-- Value added per employee
+Data: sectoral FDI, World Bank PIP, World Development Indicators.
 
-### Methods and Tools
+Current baseline sample: 830 comparable survey intervals across
+89 countries.
 
-**Language:** Python
+Methods: country and period fixed-effects regressions, distributional
+comparisons, employment interactions, and sensitivity analyses.
 
-**Libraries:** pandas, NumPy, Matplotlib, openpyxl (as applicable)
+### 2. Comparative development analysis
 
-The code supports data cleaning, variable construction, panel assembly, descriptive analysis, and visualization.
+Investigates whether foreign-owned production, domestically owned
+production, and household welfare develop together in economies with
+different histories of FDI reliance.
 
-### Research Status
+Data: UNCTAD inward FDI stocks, OECD Analytical AMNE, PIP, and WDI.
 
-This is an ongoing research project. The repository documents the empirical data-processing workflow and preliminary descriptive analysis. Results should not be interpreted as establishing causal relationships.
+Status: preliminary country classification and data harmonization.
+Ownership-data discrepancies remain under investigation.
 
-### Author
+### 3. Ireland case study
 
-Undergraduate researcher, Columbia University and Trinity College Dublin.
+Examines domestic productive linkages and differences in access to
+multinational employment opportunities across occupations, educational
+groups, and regions.
+
+Data: ABSEI, CSO, and proposed household microdata.
+
+Status: enterprise-data preparation completed in part; household-level
+analysis under development.
+
+## Repository structure
+
+- `scripts/analysis/` — current integrated analytical pipeline
+- `scripts/reporting/` — appendix and table-generation scripts
+- `results/international/` — selected international regression results
+- `results/comparative/` — preliminary comparative diagnostics
+- `archive/ireland_absei/` — earlier Ireland-specific analysis
+- `docs/` — data documentation and methodological notes
+
+## Interpretation
+
+The empirical analyses are observational. Reported relationships should
+not be interpreted as causal effects of foreign investment.
+
+The repository contains work in progress. Preliminary findings,
+specifications, and country samples may change during thesis development.
+
+## Data and reproducibility
+
+Raw and restricted datasets are not distributed through this repository.
+The analytical scripts currently require external source files and
+additional path configuration.
+
+Full replication instructions and variable documentation are being
+prepared.
